@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-11-30T22:00:08.891Z",
+  "updatedAt": "2026-11-30T22:15:10.894Z",
   "lastHeartbeat": "2026-11-30",
   "showtimes": [
     {
@@ -3113,15 +3113,7 @@
       "time": "10:30pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279660",
       "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279661",
-      "format": "MAX",
-      "time": "10:30pm",
-      "url": "https://egy.voxcinemas.com/booking/0047-279661",
-      "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279776",
@@ -3129,7 +3121,7 @@
       "time": "11:30am",
       "url": "https://egy.voxcinemas.com/booking/0047-279776",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279777",
@@ -3137,7 +3129,7 @@
       "time": "2:30pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279777",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279778",
@@ -3145,7 +3137,7 @@
       "time": "5:30pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279778",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279779",
@@ -3153,7 +3145,7 @@
       "time": "8:30pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279779",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279780",
@@ -3161,7 +3153,7 @@
       "time": "11:30pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279780",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279781",
@@ -3169,7 +3161,7 @@
       "time": "11:00am",
       "url": "https://egy.voxcinemas.com/booking/0047-279781",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279782",
@@ -3177,7 +3169,7 @@
       "time": "2:00pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279782",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279783",
@@ -3185,7 +3177,7 @@
       "time": "5:00pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279783",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279784",
@@ -3193,7 +3185,7 @@
       "time": "8:00pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279784",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279785",
@@ -3201,7 +3193,7 @@
       "time": "11:00pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279785",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279786",
@@ -3209,7 +3201,7 @@
       "time": "1:00pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279786",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279787",
@@ -3217,7 +3209,7 @@
       "time": "4:00pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279787",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279788",
@@ -3225,13 +3217,85 @@
       "time": "7:00pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279788",
       "bookable": true,
-      "date": "20261202"
+      "date": "20261201"
     },
     {
       "id": "0047-279789",
       "format": "Standard",
       "time": "10:00pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279789",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279986",
+      "format": "GOLD",
+      "time": "11:00am",
+      "url": "https://egy.voxcinemas.com/booking/0047-279986",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279987",
+      "format": "GOLD",
+      "time": "2:00pm",
+      "url": "https://egy.voxcinemas.com/booking/0047-279987",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279988",
+      "format": "GOLD",
+      "time": "5:00pm",
+      "url": "https://egy.voxcinemas.com/booking/0047-279988",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279989",
+      "format": "GOLD",
+      "time": "8:00pm",
+      "url": "https://egy.voxcinemas.com/booking/0047-279989",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279990",
+      "format": "GOLD",
+      "time": "11:00pm",
+      "url": "https://egy.voxcinemas.com/booking/0047-279990",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279992",
+      "format": "GOLD",
+      "time": "2:45pm",
+      "url": "https://egy.voxcinemas.com/booking/0047-279992",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279993",
+      "format": "GOLD",
+      "time": "5:45pm",
+      "url": "https://egy.voxcinemas.com/booking/0047-279993",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279995",
+      "format": "GOLD",
+      "time": "11:30pm",
+      "url": "https://egy.voxcinemas.com/booking/0047-279995",
+      "bookable": true,
+      "date": "20261201"
+    },
+    {
+      "id": "0047-279661",
+      "format": "MAX",
+      "time": "10:30pm",
+      "url": "https://egy.voxcinemas.com/booking/0047-279661",
       "bookable": true,
       "date": "20261202"
     },
@@ -3408,70 +3472,6 @@
       "format": "GOLD",
       "time": "8:30pm",
       "url": "https://egy.voxcinemas.com/booking/0047-279957",
-      "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279986",
-      "format": "GOLD",
-      "time": "11:00am",
-      "url": "https://egy.voxcinemas.com/booking/0047-279986",
-      "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279987",
-      "format": "GOLD",
-      "time": "2:00pm",
-      "url": "https://egy.voxcinemas.com/booking/0047-279987",
-      "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279988",
-      "format": "GOLD",
-      "time": "5:00pm",
-      "url": "https://egy.voxcinemas.com/booking/0047-279988",
-      "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279989",
-      "format": "GOLD",
-      "time": "8:00pm",
-      "url": "https://egy.voxcinemas.com/booking/0047-279989",
-      "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279990",
-      "format": "GOLD",
-      "time": "11:00pm",
-      "url": "https://egy.voxcinemas.com/booking/0047-279990",
-      "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279992",
-      "format": "GOLD",
-      "time": "2:45pm",
-      "url": "https://egy.voxcinemas.com/booking/0047-279992",
-      "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279993",
-      "format": "GOLD",
-      "time": "5:45pm",
-      "url": "https://egy.voxcinemas.com/booking/0047-279993",
-      "bookable": true,
-      "date": "20261202"
-    },
-    {
-      "id": "0047-279995",
-      "format": "GOLD",
-      "time": "11:30pm",
-      "url": "https://egy.voxcinemas.com/booking/0047-279995",
       "bookable": true,
       "date": "20261202"
     }
