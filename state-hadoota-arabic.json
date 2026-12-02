@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T18:24:33.135Z",
+  "updatedAt": "2026-12-02T23:25:44.177Z",
   "lastHeartbeat": "2026-12-02",
   "showtimes": [
     {
@@ -3673,6 +3673,14 @@
       "time": "10:30pm",
       "url": "https://egy.voxcinemas.com/booking/0047-280481",
       "bookable": true,
+      "date": "20261203"
+    },
+    {
+      "id": "0047-280580",
+      "format": "GOLD",
+      "time": "2:40am",
+      "url": "https://egy.voxcinemas.com/booking/0047-280580",
+      "bookable": false,
       "date": "20261203"
     },
     {
