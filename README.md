@@ -1,6 +1,6 @@
 # VOX showtime agent
 
-Watches **Dune: Part Three** and **Hadoota** at **VOX City Centre Almaza** (egy.voxcinemas.com) and sends an alert (ntfy push, Telegram and/or WhatsApp) when new showtimes appear. Runs on GitHub Actions every 15 minutes, around the clock.
+Watches **Dune: Part Three** at **VOX City Centre Almaza** (egy.voxcinemas.com) and sends an alert (ntfy push, Telegram and/or WhatsApp) when new showtimes appear. Runs on GitHub Actions every 15 minutes, around the clock.
 
 ## How it works
 1. Playwright drives a real Google Chrome (under a virtual display on GitHub Actions) to open the VOX showtimes page. The site's Akamai bot protection blocks plain HTTP clients and Playwright's headless Chromium, so a real browser is needed.

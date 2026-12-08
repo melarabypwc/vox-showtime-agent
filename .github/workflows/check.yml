@@ -42,7 +42,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 355
     env:
-      MOVIES: "dune-part-three hadoota-arabic"
+      MOVIES: "dune-part-three"
       CINEMA_SLUG: city-centre-almaza
       CALLMEBOT_PHONE: ${{ secrets.CALLMEBOT_PHONE }}
       CALLMEBOT_APIKEY: ${{ secrets.CALLMEBOT_APIKEY }}

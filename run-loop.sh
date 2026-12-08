@@ -11,7 +11,7 @@
 #   - the previous run ended long before this one started ("agent was paused")
 set -u
 
-MOVIES=${MOVIES:-"dune-part-three hadoota-arabic"}
+MOVIES=${MOVIES:-"dune-part-three"}
 INTERVAL=${INTERVAL_SECONDS:-900}         # 15 min
 DURATION=${LOOP_SECONDS:-20400}           # 5h40m, under GitHub's 6h job limit
 FAIL_ALERT_AFTER=${FAIL_ALERT_AFTER:-4}   # consecutive failed attempts before alerting
